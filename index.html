@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guess Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+    <div class="game-card">
+      <div class="icon">🎯</div>
+
+      <h1>Number Guess Game</h1>
+      <p class="subtitle">Guess the secret number between 1 and 100</p>
+
+      <div class="input-box">
+        <input type="number" id="guessInput" placeholder="Enter your guess" min="1" max="100" />
+      </div>
+
+      <div class="buttons">
+        <button onclick="checkGuess()" class="check-btn">Check Guess</button>
+        <button onclick="resetGame()" class="reset-btn">Reset</button>
+      </div>
+
+      <div class="result-box">
+        <h2 id="message">Start guessing...</h2>
+        <p id="attempts">Attempts: 0</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
